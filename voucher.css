@@ -1,0 +1,84 @@
+
+body{
+   background-color: rgb(255, 255, 174);
+}
+.main{
+    text-align: center;
+    width: 800px;
+    height: 800px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+}
+.voucher1{
+    background: url(images/voucher.png);
+    width: 400px;
+    height: 400px;
+    background-size: cover;
+   
+   
+}
+h1{
+    text-align: center;
+    margin-top: 200px;
+    text-decoration: underline;
+    
+    font-family:cursive;
+}
+h2{
+    font-family: monospace;
+    font-size: 30px;
+}
+.voucher2{
+    background: url(images/voucher.png);
+    width: 400px;
+    height: 400px;
+    background-size: cover;
+}
+.voucher3{
+    background: url(images/voucher.png);
+    width: 400px;
+    height: 400px;
+    background-size: cover;
+}
+.voucher4{
+    background: url(images/voucher.png);
+    width: 400px;
+    height: 400px;
+    background-size: cover;
+}
+.h1{
+    font-family: 'Great Vibes', cursive;
+    font-weight: 20px;
+    text-align: center;
+    font-size: 80px;
+    text-decoration: none;
+}
+.h2{
+    text-align: center;
+    font-size: 40px;
+    font-family: "Edu NSW ACT cursive", cursive;
+}
+a{
+    text-align: center;
+    text-transform: uppercase;
+    text-decoration: underline ;
+    font-size: 30px;
+    font-family: fantasy;
+    color: red;
+    align-self: center;
+}
+    
+   
+.click{
+    width: 250px;
+    height: 100px;
+    background-color: pink;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: 180px;
+    border-radius: 10px 10px 10px 10px;
+
+}
